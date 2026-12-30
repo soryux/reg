@@ -1,0 +1,41 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\Background\shell\PowerShellCorex64]
+"ExtendedSubCommandsKey"="Directory\\ContextMenus\\PowerShellCorex64"
+"MUIVerb"="&PowerShell Core"
+"Icon"="D:\\Scoop\\apps\\windows-terminal\\current\\wt.exe"
+
+[HKEY_CURRENT_USER\Software\Classes\Drive\shell\PowerShellCorex64]
+"MUIVerb"="&PowerShell Core"
+"Icon"="D:\\Scoop\\apps\\windows-terminal\\current\\wt.exe"
+"ExtendedSubCommandsKey"="Directory\\ContextMenus\\PowerShellCorex64"
+
+[HKEY_CURRENT_USER\Software\Classes\DesktopBackground\Shell\PowerShellCorex64]
+"MUIVerb"="&PowerShell Core"
+"Icon"="D:\\Scoop\\apps\\windows-terminal\\current\\wt.exe"
+"ExtendedSubCommandsKey"="Directory\\ContextMenus\\PowerShellCorex64"
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\shell\PowerShellCorex64]
+"MUIVerb"="&PowerShell Core"
+"Icon"="D:\\Scoop\\apps\\windows-terminal\\current\\wt.exe"
+"ExtendedSubCommandsKey"="Directory\\ContextMenus\\PowerShellCorex64"
+
+[HKEY_CURRENT_USER\Software\Classes\LibraryFolder\background\shell\PowerShellCorex64]
+"MUIVerb"="&PowerShell Core"
+"Icon"="D:\\Scoop\\apps\\windows-terminal\\current\\wt.exe"
+"ExtendedSubCommandsKey"="Directory\\ContextMenus\\PowerShellCorex64"
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\ContextMenus\PowerShellCorex64\shell\openpwsh]
+"MUIVerb"="Open &here"
+"Icon"="D:\\Scoop\\apps\\windows-terminal\\current\\wt.exe"
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\ContextMenus\PowerShellCorex64\shell\openpwsh\command]
+@="\"D:\\Scoop\\shims\\wt.exe\" -d \"%V\""
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\ContextMenus\PowerShellCorex64\shell\runas]
+"MUIVerb"="Open here as &Administrator"
+"Icon"="D:\\Scoop\\apps\\windows-terminal\\current\\wt.exe"
+"HasLUAShield"=""
+
+[HKEY_CURRENT_USER\Software\Classes\Directory\ContextMenus\PowerShellCorex64\shell\runas\command]
+@="powershell.exe -NoProfile -Command \"Start-Process 'D:\\Scoop\\shims\\wt.exe' -ArgumentList '-d', ('\\\"' + '%V' + '\\\"') -Verb RunAs\""

@@ -1,0 +1,2 @@
+# reg
+terminal reg
